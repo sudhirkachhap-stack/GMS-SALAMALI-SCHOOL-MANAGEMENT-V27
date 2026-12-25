@@ -1,0 +1,17 @@
+{
+  "name": "Govt. Middle School Salamali",
+  "short_name": "GMS Salamali",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#0f2b68",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
